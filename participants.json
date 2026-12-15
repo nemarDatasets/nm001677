@@ -1,0 +1,16 @@
+{
+  "participant_id": {
+    "Description": "Public source participant label normalized from three digits to two digits to match the deposited recording filenames"
+  },
+  "age": {
+    "Description": "Age from the source participants table",
+    "Units": "years"
+  },
+  "sex": {
+    "Description": "Sex from the source participants table",
+    "Levels": {
+      "F": "female",
+      "M": "male"
+    }
+  }
+}

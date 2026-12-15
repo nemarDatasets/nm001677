@@ -1,0 +1,24 @@
+name	type	units	description	sampling_frequency	status	status_description
+P3	EEG	uV	DSI-24 research EEG system channel; Deposited EDF signal retained; day/month acquisition-date precision coarsened to year-only in the header	300	good	n/a
+C3	EEG	uV	DSI-24 research EEG system channel; Deposited EDF signal retained; day/month acquisition-date precision coarsened to year-only in the header	300	good	n/a
+F3	EEG	uV	DSI-24 research EEG system channel; Deposited EDF signal retained; day/month acquisition-date precision coarsened to year-only in the header	300	good	n/a
+Fz	EEG	uV	DSI-24 research EEG system channel; Deposited EDF signal retained; day/month acquisition-date precision coarsened to year-only in the header	300	good	n/a
+F4	EEG	uV	DSI-24 research EEG system channel; Deposited EDF signal retained; day/month acquisition-date precision coarsened to year-only in the header	300	good	n/a
+C4	EEG	uV	DSI-24 research EEG system channel; Deposited EDF signal retained; day/month acquisition-date precision coarsened to year-only in the header	300	good	n/a
+P4	EEG	uV	DSI-24 research EEG system channel; Deposited EDF signal retained; day/month acquisition-date precision coarsened to year-only in the header	300	good	n/a
+Cz	EEG	uV	DSI-24 research EEG system channel; Deposited EDF signal retained; day/month acquisition-date precision coarsened to year-only in the header	300	good	n/a
+Pz	EEG	uV	DSI-24 research EEG system channel; Deposited EDF signal retained; day/month acquisition-date precision coarsened to year-only in the header	300	good	n/a
+Fp1	EEG	uV	DSI-24 research EEG system channel; Deposited EDF signal retained; day/month acquisition-date precision coarsened to year-only in the header	300	good	n/a
+Fp2	EEG	uV	DSI-24 research EEG system channel; Deposited EDF signal retained; day/month acquisition-date precision coarsened to year-only in the header	300	good	n/a
+T3	EEG	uV	DSI-24 research EEG system channel; Deposited EDF signal retained; day/month acquisition-date precision coarsened to year-only in the header	300	good	n/a
+T5	EEG	uV	DSI-24 research EEG system channel; Deposited EDF signal retained; day/month acquisition-date precision coarsened to year-only in the header	300	good	n/a
+O1	EEG	uV	DSI-24 research EEG system channel; Deposited EDF signal retained; day/month acquisition-date precision coarsened to year-only in the header	300	good	n/a
+O2	EEG	uV	DSI-24 research EEG system channel; Deposited EDF signal retained; day/month acquisition-date precision coarsened to year-only in the header	300	good	n/a
+X3	EEG	uV	DSI-24 research EEG system channel; Deposited EDF signal retained; day/month acquisition-date precision coarsened to year-only in the header	300	good	n/a
+X2	EEG	uV	DSI-24 research EEG system channel; Deposited EDF signal retained; day/month acquisition-date precision coarsened to year-only in the header	300	good	n/a
+F7	EEG	uV	DSI-24 research EEG system channel; Deposited EDF signal retained; day/month acquisition-date precision coarsened to year-only in the header	300	good	n/a
+F8	EEG	uV	DSI-24 research EEG system channel; Deposited EDF signal retained; day/month acquisition-date precision coarsened to year-only in the header	300	good	n/a
+X1	EEG	uV	DSI-24 research EEG system channel; Deposited EDF signal retained; day/month acquisition-date precision coarsened to year-only in the header	300	good	n/a
+A2	EEG	uV	DSI-24 research EEG system channel; Deposited EDF signal retained; day/month acquisition-date precision coarsened to year-only in the header	300	good	n/a
+T6	EEG	uV	DSI-24 research EEG system channel; Deposited EDF signal retained; day/month acquisition-date precision coarsened to year-only in the header	300	good	n/a
+T4	EEG	uV	DSI-24 research EEG system channel; Deposited EDF signal retained; day/month acquisition-date precision coarsened to year-only in the header	300	good	n/a

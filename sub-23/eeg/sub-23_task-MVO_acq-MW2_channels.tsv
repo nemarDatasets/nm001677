@@ -1,0 +1,2 @@
+name	type	units	description	sampling_frequency	status	status_description
+Electrode	EEG	uV	MindWave Mobile 2 consumer EEG system channel; Deposited EDF signal retained; day/month acquisition-date precision coarsened to year-only in the header	512	good	n/a

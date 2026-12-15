@@ -1,0 +1,10 @@
+{
+  "TaskName": "jaw clenching",
+  "SamplingFrequency": 512,
+  "PowerLineFrequency": "n/a",
+  "EEGReference": "n/a",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "Source channel labels retained; placement details are not documented in the record",
+  "Manufacturer": "BrainLink Pro consumer EEG system",
+  "SoftwareFilters": "n/a"
+}

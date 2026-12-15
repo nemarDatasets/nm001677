@@ -1,0 +1,8 @@
+name	type	units	description	sampling_frequency	status	status_description
+TP9	EEG	uV	Muse 2 consumer EEG system channel; Deposited EDF signal retained; day/month acquisition-date precision coarsened to year-only in the header	256	good	n/a
+AF7	EEG	uV	Muse 2 consumer EEG system channel; Deposited EDF signal retained; day/month acquisition-date precision coarsened to year-only in the header	256	good	n/a
+AF8	EEG	uV	Muse 2 consumer EEG system channel; Deposited EDF signal retained; day/month acquisition-date precision coarsened to year-only in the header	256	good	n/a
+TP10	EEG	uV	Muse 2 consumer EEG system channel; Deposited EDF signal retained; day/month acquisition-date precision coarsened to year-only in the header	256	good	n/a
+Right AUX	EEG	uV	Muse 2 consumer EEG system channel; Deposited EDF signal retained; day/month acquisition-date precision coarsened to year-only in the header	256	good	n/a
+Secondary Timest-0	EEG	uV	Muse 2 consumer EEG system channel; Deposited EDF signal retained; day/month acquisition-date precision coarsened to year-only in the header	256	good	n/a
+Secondary Timest-1	EEG	uV	Muse 2 consumer EEG system channel; Deposited EDF signal retained; day/month acquisition-date precision coarsened to year-only in the header	256	good	n/a

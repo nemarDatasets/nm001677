@@ -1,0 +1,4 @@
+1.0.0 2026-12-15
+  - Converted all 574 raw recordings and all 30 participants from Figshare version 1.
+  - Retained signals from 456 source EDF recordings while coarsening acquisition dates to year-only, converted 118 FX2 EEG text recordings without filtering or resampling, and recovered structured event markers for the 456 EDF recordings from their corresponding derivative MAT files.
+  - Source: versioned Figshare DOI 10.6084/m9.figshare.30162868.v1.

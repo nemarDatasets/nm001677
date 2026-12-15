@@ -1,0 +1,3 @@
+name	type	units	description	sampling_frequency	status	status_description
+EEG1	EEG	uV	NeuroNicle FX2 consumer EEG system channel; Two deposited EEG columns converted from tab-delimited microvolts to BrainVision without filtering or resampling	250	good	n/a
+EEG2	EEG	uV	NeuroNicle FX2 consumer EEG system channel; Two deposited EEG columns converted from tab-delimited microvolts to BrainVision without filtering or resampling	250	good	n/a

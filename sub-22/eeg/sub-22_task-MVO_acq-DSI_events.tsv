@@ -1,0 +1,25 @@
+onset	duration	trial_type	source_event_code	source_event_type	sample
+1.000000000	0	experiment_start	1	OVTK_StimulationId_Number_00	300
+61.000000000	0	task_start	2	OVTK_StimulationId_Number_01	18300
+64.000000000	0	task_performing_beep	3	OVTK_StimulationId_Number_02	19200
+67.000000000	0	task_performing_beep	3	OVTK_StimulationId_Number_02	20100
+70.000000000	0	task_performing_beep	3	OVTK_StimulationId_Number_02	21000
+73.000000000	0	task_performing_beep	3	OVTK_StimulationId_Number_02	21900
+76.000000000	0	task_performing_beep	3	OVTK_StimulationId_Number_02	22800
+79.000000000	0	task_performing_beep	3	OVTK_StimulationId_Number_02	23700
+82.000000000	0	task_performing_beep	3	OVTK_StimulationId_Number_02	24600
+85.000000000	0	task_performing_beep	3	OVTK_StimulationId_Number_02	25500
+88.000000000	0	task_performing_beep	3	OVTK_StimulationId_Number_02	26400
+91.000000000	0	task_performing_beep	3	OVTK_StimulationId_Number_02	27300
+94.000000000	0	task_performing_beep	3	OVTK_StimulationId_Number_02	28200
+97.000000000	0	task_performing_beep	3	OVTK_StimulationId_Number_02	29100
+100.000000000	0	task_performing_beep	3	OVTK_StimulationId_Number_02	30000
+103.000000000	0	task_performing_beep	3	OVTK_StimulationId_Number_02	30900
+106.000000000	0	task_performing_beep	3	OVTK_StimulationId_Number_02	31800
+109.000000000	0	task_performing_beep	3	OVTK_StimulationId_Number_02	32700
+112.000000000	0	task_performing_beep	3	OVTK_StimulationId_Number_02	33600
+115.000000000	0	task_performing_beep	3	OVTK_StimulationId_Number_02	34500
+118.000000000	0	task_performing_beep	3	OVTK_StimulationId_Number_02	35400
+121.000000000	0	task_performing_beep	3	OVTK_StimulationId_Number_02	36300
+124.000000000	0	task_end	4	OVTK_StimulationId_Number_03	37200
+184.000000000	0	experiment_end	5	condition 5	55200

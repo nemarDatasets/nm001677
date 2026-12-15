@@ -1,0 +1,10 @@
+{
+  "TaskName": "head movement with eyes closed",
+  "SamplingFrequency": 300,
+  "PowerLineFrequency": "n/a",
+  "EEGReference": "n/a",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "Source channel labels retained; placement details are not documented in the record",
+  "Manufacturer": "DSI-24 research EEG system",
+  "SoftwareFilters": "n/a"
+}

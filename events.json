@@ -1,0 +1,36 @@
+{
+  "onset": {
+    "Description": "Zero-based event onset converted from the one-based sample latency in the supplied derivative MAT file",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "The source supplies point markers without durations",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Meaning given by the source README",
+    "Levels": {
+      "experiment_start": "experiment start",
+      "task_start": "task start",
+      "task_performing_beep": "task performing beep",
+      "task_end": "task end",
+      "experiment_end": "experiment end"
+    }
+  },
+  "source_event_code": {
+    "Description": "Source edftype value",
+    "Levels": {
+      "1": "experiment_start",
+      "2": "task_start",
+      "3": "task_performing_beep",
+      "4": "task_end",
+      "5": "experiment_end"
+    }
+  },
+  "source_event_type": {
+    "Description": "Source event type string retained verbatim"
+  },
+  "sample": {
+    "Description": "Zero-based sample index converted from the one-based source latency"
+  }
+}
