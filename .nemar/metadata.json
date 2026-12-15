@@ -1,0 +1,71 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Minkyu Ahn": {
+      "orcid": "0000-0001-6512-0167"
+    },
+    "Yeeun Lee": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.30162868.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001677",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001677",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "EEG dataset of consumer- and research-grade systems",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "448 MB (575 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "A raw EEG dataset of 574 recordings from 30 healthy adults, acquired simultaneously with four consumer-grade systems (BrainLink Pro, Muse 2, MindWave Mobile 2, NeuroNicle FX2) and one research-grade system (DSI-24). Tasks include eye blinking, jaw clenching, and head movement with eyes open or closed, each with pre-task rest, task, and post-task rest phases. The dataset supports comparison of signal characteristics and artifact susceptibility between consumer and research EEG devices.",
+  "methods_description": "Participants performed eye blinking, jaw clenching, and head movement tasks (eyes open and eyes closed) while EEG was recorded with five devices at sampling rates of 512, 300, 250, 256, and 512 Hz. Each recording comprised pre-task rest, task performance, and post-task rest. Event markers were recovered from derivative MAT files and converted to BIDS event tables. NeuroNicle FX2 text recordings were converted to BrainVision without filtering or resampling.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "consumer-grade EEG"
+    },
+    {
+      "term": "research-grade EEG"
+    },
+    {
+      "term": "device comparison"
+    },
+    {
+      "term": "motion artifacts"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
+  "source_hash": "48818fd6af60ffa40dddcea56a62a3914fd10aa7cf6fd8959ec627484d7e98ee"
+}
