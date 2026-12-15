@@ -24,5 +24,6 @@
   "HowToAcknowledge": "Cite the versioned Figshare source release 10.6084/m9.figshare.30162868.v1 and its registry creators Minkyu Ahn and Yeeun Lee.",
   "DatasetLinks": {
     "source": "https://figshare.com/articles/dataset/EEG_dataset_of_consumer-_and_research-grade_systems/30162868/1"
-  }
+  },
+  "DatasetDOI": "10.82901/nemar.nm001677"
 }
